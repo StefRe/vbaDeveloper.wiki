@@ -1,5 +1,3 @@
-# Workflow
-
 ## xls* --> git
 - unzip
 - convert `xl\vbaProject.bin` to `*.bas` / `*.cls` / `*.frm` + `*.frx` (binary)
